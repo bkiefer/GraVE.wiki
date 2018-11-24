@@ -9,7 +9,10 @@
       - Copy selected node(s) (to "clipboard" (keep id's?))
       - Cut selected node(s) (Copy and Remove (s.a.))
       - Add node(s) in the clipboard
+
         (eventually create unique id's, copy on paste?)
+        
+        can be merged with "Add new node": leave id null to signal new node
 
     - integrate the automaton compiler (at least start compilation from GUI)
     - undo/redo for all editing
