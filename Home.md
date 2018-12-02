@@ -2,7 +2,7 @@
 ## Graphical Editor 
 ### Absolutely necessary functionality
 
-  * check for project change -> close/save warnings (hashCode?)
+  * check for project change -> close/save warnings (hashCode?) +
   * cut/copy/paste of nodes and subgraphs
     * `addNewEdge`: Add single edge (from panel) (selected after insertion)
     * `removeEdge`: Remove single edge (selected)
